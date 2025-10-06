@@ -1,0 +1,13 @@
+#include<iostream>
+using namespace std;
+#include "queue.cpp"
+struct Boys{
+    int tick;
+    int person;
+}
+void tickets(){
+    
+}
+int main(){
+
+}
